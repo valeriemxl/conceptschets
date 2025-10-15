@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conceptschets</title>
+    <link rel="stylesheet" href="styles/style.css" />
+</head>
+
+<body>
+    <header class="site-header" role="banner">
+        <h1>AI Matchmaker voor werk</h1>
+        <p class="tagline">Een eenvoudige, toegankelijke app die helpt bij het vinden van passend werk.</p>
+    </header>
+
+    <main>
+        <!-- Hero / pitch -->
+        <section class="hero" aria-labelledby="hero-title">
+            <h2 id="hero-title">Wat is het?</h2>
+            <p>Een vriendelijke AI-buddy helpt mensen met een licht verstandelijke beperking hun talenten te ontdekken
+                en passende banen te vinden.</p>
+            <div class="cta-row">
+                <button class="btn primary">Probeer de vragenlijst</button>
+                <button class="btn">Voor bedrijven</button>
+            </div>
+        </section>
+
+        <!-- Doelgroep -->
+        <section class="card" aria-labelledby="doel-title">
+            <h3 id="doel-title">Doelgroep</h3>
+            <ul>
+                <li>Primaire doelgroep: mensen met LVB die hulp nodig hebben bij solliciteren.</li>
+                <li>Secundair: inclusieve bedrijven en jobcoaches.</li>
+            </ul>
+        </section>
+
+        <!-- Designfocus -->
+        <section class="card" aria-labelledby="design-title">
+            <h3 id="design-title">Designfocus</h3>
+            <ul>
+                <li>👀 Eenvoudige taal & pictogrammen</li>
+                <li>🔊 Spraak- en beeldondersteuning</li>
+                <li>↔️ Consistente ervaring op mobiel en desktop</li>
+                <li>🤝 Menselijke, coachende AI</li>
+            </ul>
+        </section>
+
+        <!-- AI-buddy voorbeeld -->
+        <section class="side-by-side">
+            <div class="card buddy" aria-labelledby="buddy-title">
+                <h3 id="buddy-title">AI-Buddy</h3>
+                <div class="buddy-row">
+                    <div class="avatar">🤖</div>
+                    <div>
+                        <p class="lead">Hoi! Ik ben Jasmijn, jouw buddy. Zullen we beginnen met een korte vragenlijst?
+                        </p>
+                        <div class="small">Directe feedback • Eenvoudige taal • Oefenen voor sollicitaties</div>
+                    </div>
+                </div>
+                <div class="cta-row">
+                    <button class="btn">Start oefening</button>
+                    <button class="btn">Bekijk profiel</button>
+                </div>
+            </div>
+
+            <!-- Voorbeeld vacaturekaart -->
+            <div class="card job">
+                <h3>Voorbeeld vacature</h3>
+                <p class="muted">Magazijnmedewerker (parttime)</p>
+                <ul>
+                    <li>Wat je doet: dozen sorteren en kleine taken uitvoeren.</li>
+                    <li>Werktijden: ochtend of middag (kort)</li>
+                    <li>Belangrijk: vriendelijk team, rustige taken.</li>
+                </ul>
+                <div class="cta-row">
+                    <button class="btn">Meer uitleg</button>
+                    <button class="btn">Solliciteer oefenen</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Functies -->
+        <section class="card" aria-labelledby="features-title">
+            <h3 id="features-title">Basisfuncties</h3>
+            <div class="features-grid">
+                <div class="feature">
+                    <h4>Vragenlijst</h4>
+                    <p>Iconen en korte vragen om interesses te vinden.</p>
+                </div>
+                <div class="feature">
+                    <h4>Persoonlijk profiel</h4>
+                    <p>AI vat sterke kanten samen in eenvoudige taal.</p>
+                </div>
+                <div class="feature">
+                    <h4>Vacaturecheck</h4>
+                    <p>AI controleert en vereenvoudigt vacatureteksten.</p>
+                </div>
+                <div class="feature">
+                    <h4>Oefeninterview</h4>
+                    <p>Simpele rollenspellen met feedback.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mock vragenlijst (zeer simpel) -->
+        <section class="card" aria-labelledby="form-title">
+            <h3 id="form-title">Snel voorbeeld: Vragenlijst (mock)</h3>
+            <form class="simple-form" aria-label="Voorbeeldvragen">
+                <label>
+                    1) Houd je van werken binnen of buiten?
+                    <div class="radio-row">
+                        <label><input type="radio" name="binnen-uiten" /> Binnen</label>
+                        <label><input type="radio" name="binnen-uiten" /> Buiten</label>
+                    </div>
+                </label>
+
+                <label>
+                    2) Werk je liever:
+                    <div class="radio-row">
+                        <label><input type="radio" name="soort-werk" /> Met je handen</label>
+                        <label><input type="radio" name="soort-werk" /> Met klantcontact</label>
+                        <label><input type="radio" name="soort-werk" /> Achter een computer</label>
+                    </div>
+                </label>
+
+                <label>
+                    3) Welke dagen kun je werken?
+                    <div class="checkbox-row">
+                        <label><input type="checkbox" /> Ma</label>
+                        <label><input type="checkbox" /> Di</label>
+                        <label><input type="checkbox" /> Woe</label>
+                        <label><input type="checkbox" /> Do</label>
+                        <label><input type="checkbox" /> Vrij</label>
+                    </div>
+                </label>
+
+                <div class="cta-row">
+                    <button class="btn primary" type="button">Verstuur (demo)</button>
+                    <button class="btn" type="reset">Reset</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Valkuilen -->
+        <section class="card" aria-labelledby="risks-title">
+            <h3 id="risks-title">Valkuilen & aandachtspunten</h3>
+            <ul>
+                <li>Privacy: duidelijk uitleggen wat er met data gebeurt.</li>
+                <li>Simpel houden: te veel tekst overweldigt.</li>
+                <li>AI ondersteunt, de gebruiker behoudt keuzevrijheid.</li>
+            </ul>
+        </section>
+
+        <!-- Footer summary -->
+        <section class="card summary" aria-labelledby="summary-title">
+            <h3 id="summary-title">Korte samenvatting</h3>
+            <p>Een toegankelijke AI-toepassing die LVB-ers ondersteunt bij het vinden van werk door heldere
+                communicatie, visuele hulp en oefenmogelijkheden.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <small>Wireframe — niet functioneel. Concept: AI Matchmaker voor werk.</small>
+    </footer>
+</body>
+
+</html>

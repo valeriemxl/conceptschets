@@ -1,0 +1,197 @@
+/* Simpele low-fi wireframe styling */
+:root {
+    --bg: #f7f7f8;
+    --card: #ffffff;
+    --muted: #666;
+    --accent: #1565c0;
+    --gap: 14px;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+* {
+    box-sizing: border-box
+}
+
+html,
+body {
+    height: 100%
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: #111;
+    line-height: 1.4;
+    padding: 24px;
+}
+
+/* Header */
+.site-header {
+    max-width: 1000px;
+    margin: 0 auto 18px;
+    text-align: center;
+}
+
+.site-header h1 {
+    margin: 0 0 6px;
+    font-size: 1.6rem;
+    letter-spacing: -0.3px;
+}
+
+.tagline {
+    margin: 0;
+    color: var(--muted)
+}
+
+/* Layout */
+main {
+    max-width: 1000px;
+    margin: 18px auto;
+    display: grid;
+    gap: var(--gap);
+    grid-template-columns: 1fr;
+}
+
+/* Cards */
+.card {
+    background: var(--card);
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.03);
+}
+
+/* Hero */
+.hero p {
+    margin: 8px 0 12px
+}
+
+.cta-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap
+}
+
+.btn {
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: transparent;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn:focus {
+    outline: 3px solid #cfe4ff
+}
+
+.btn.primary {
+    background: var(--accent);
+    color: #fff;
+    border-color: transparent
+}
+
+/* Side-by-side area */
+.side-by-side {
+    display: grid;
+    gap: 12px;
+}
+
+@media(min-width:700px) {
+    .side-by-side {
+        grid-template-columns: 1fr 1fr
+    }
+}
+
+/* Buddy */
+.buddy-row {
+    display: flex;
+    gap: 12px;
+    align-items: center
+}
+
+.avatar {
+    font-size: 40px;
+    background: #eef6ff;
+    border-radius: 8px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px
+}
+
+.lead {
+    margin: 0 0 6px
+}
+
+.small {
+    color: var(--muted);
+    font-size: 0.9rem
+}
+
+/* Features */
+.features-grid {
+    display: grid;
+    gap: 10px;
+}
+
+@media(min-width:700px) {
+    .features-grid {
+        grid-template-columns: repeat(4, 1fr)
+    }
+}
+
+.feature h4 {
+    margin: 0 0 6px;
+    font-size: 1rem
+}
+
+.feature p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem
+}
+
+/* Simple form */
+.simple-form label {
+    display: block;
+    margin: 8px 0;
+    font-weight: 600
+}
+
+.radio-row,
+.checkbox-row {
+    display: flex;
+    gap: 8px;
+    margin-top: 6px;
+    flex-wrap: wrap
+}
+
+.muted {
+    color: var(--muted)
+}
+
+/* Summary & footer */
+.summary p {
+    margin: 0
+}
+
+.site-footer {
+    max-width: 1000px;
+    margin: 14px auto;
+    text-align: center;
+    color: var(--muted)
+}
+
+/* Accessibility helpers */
+button[disabled] {
+    opacity: 0.5;
+    cursor: not-allowed
+}
+
+/* Utility */
+ul {
+    margin: 8px 0 0;
+    padding-left: 18px
+}
